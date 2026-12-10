@@ -3,7 +3,7 @@
 Live chat notebook for **[Al-Khwarizmi-3B](https://huggingface.co/mzoelfakar/Al-Khwarizmi-3B)**, an AI math tutor named after Muhammad al-Khwarizmi, the 9th-century mathematician whose name is the direct origin of the word "algorithm". The model is a fine-tuned version of `HuggingFaceTB/SmolLM3-3B-Base` using the `GSM8K` dataset.
 
 **Try the model online** via Colab, with no local setup required: 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mzoelfakar/Al-Khwarizmi-3B/blob/main/Al-Khwarizmi-3B.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mzoelfakar/Al-Khwarizmi-3B/blob/main/Al-Khwarizmi-3B)
 
 ## About the model
 
@@ -11,7 +11,7 @@ The model files for download and model card for full details are available in it
 
 ## Calculator-in-the-loop
 
-Al-Khwarizmi-3B writes GSM8K-style <<expression=result>> annotations, so at inference time you can pause generation as soon as the model emits = inside a <<…>> block, calculate the precise result with a calculator, append the exact result, and resume generating from the extended text (the [Colab demo](https://colab.research.google.com/github/mzoelfakar/Al-Khwarizmi-3B/blob/main/Al-Khwarizmi-3B.ipynb) includes a ready-made StoppingCriteria loop), which corrects arithmetic slips without changing the weights.
+Al-Khwarizmi-3B writes GSM8K-style <<expression=result>> annotations, so at inference time you can pause generation as soon as the model emits = inside a <<…>> block, calculate the precise result with a calculator, append the exact result, and resume generating from the extended text (the [Colab demo](https://colab.research.google.com/github/mzoelfakar/Al-Khwarizmi-3B/blob/main/Al-Khwarizmi-3B) includes a ready-made StoppingCriteria loop), which corrects arithmetic slips without changing the weights.
 
 ## Note on raw output formatting
 
